@@ -1,0 +1,40 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw);
+
+.em-flex { @apply tw:flex; }
+.em-flex-wrap { @apply tw:flex-wrap; }
+.em-flex-column { @apply tw:flex-col; }
+.em-flex-align-center { @apply tw:items-center; }
+.em-flex-center { @apply tw:justify-center; }
+.em-relative { @apply tw:relative; }
+
+/* The saved newsletter form originally injects these honeypot styles. */
+#wpforms-39471-field_1-container {
+  position: absolute !important;
+  overflow: hidden !important;
+  display: inline !important;
+  height: 1px !important;
+  width: 1px !important;
+  z-index: -1000 !important;
+  padding: 0 !important;
+}
+#wpforms-39471-field_1-container input { visibility: hidden; }
+#wpforms-conversational-form-page #wpforms-39471-field_1-container label { counter-increment: none; }
+
+#site-content > .elementor-6069[hidden],
+#buypc-catalog[hidden] { display: none !important; }
+.buypc-catalog {
+  @apply tw:py-8 tw:md:py-12;
+  scroll-margin-top: 8rem;
+}
+.buypc-catalog > h1 { @apply tw:mt-3 tw:mb-2; }
+.buypc-catalog > a { color: var(--em-color__primary); }
+.buypc-catalog .buypc-catalog-grid {
+  @apply tw:mt-6 tw:grid tw:grid-cols-2 tw:gap-3 tw:md:grid-cols-3 tw:xl:grid-cols-5;
+}
+.buypc-catalog .buypc-catalog-grid > li.product {
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
