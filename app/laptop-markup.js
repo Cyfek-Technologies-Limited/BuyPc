@@ -67,7 +67,7 @@ export function storefrontMarkup({ brands, products }, params) {
     : "";
   const strip = ["HP", "Dell", "Samsung"].map(name => {
     const id = brands.find(brand => brand.name.toLowerCase() === name.toLowerCase())?.id;
-    return `<a href="${id ? brandLink(id) : `/?s=${encodeURIComponent(name)}#laptop-catalog`}" class="buypc-featured-brand">${escape(name)}</a>`;
+    return `<a href="${id ? brandLink(id) : `/?s=${encodeURIComponent(name)}#laptop-catalog`}" class="buypc-featured-brand"><img src="/laptop-brand-logos/${name.toLowerCase()}.svg" alt="${escape(name)}"></a>`;
   }).join("");
   const visible = new Set(matching.map(product => product.id));
   return {

@@ -72,11 +72,10 @@
   place-items: center;
   min-height: 76px;
   background: #f4f7ff;
-  color: #172554;
-  font-size: clamp(16px, 3vw, 32px);
-  font-weight: 800;
+  border: 1px solid #cbd5e1;
 }
-.buypc-featured-brand + .buypc-featured-brand { border-inline-start: 2px solid white; }
+.buypc-featured-brand + .buypc-featured-brand { border-inline-start: 0; }
+.buypc-featured-brand img { width: min(68%, 142px); height: clamp(30px, 5vw, 45px); object-fit: contain; }
 .buypc-featured-brand:first-child { border-radius: 12px 0 0 12px; }
 .buypc-featured-brand:last-child { border-radius: 0 12px 12px 0; }
 .buypc-featured-brand:hover { color: #1d4ed8; background: #e7efff; }
