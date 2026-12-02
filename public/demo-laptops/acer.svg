@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Laptop illustration">
+  <defs>
+    <linearGradient id="screen" x2=".92" y2="1">
+      <stop stop-color="#164844"/><stop offset="1" stop-color="#79bb76"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#dce2ed"/><stop offset="1" stop-color="#647084"/>
+    </linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#26344a" stop-opacity=".25"/><stop offset="1" stop-color="#26344a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="320" cy="460" rx="275" ry="33" fill="url(#shadow)"/>
+  <rect x="99" y="166" width="442" height="277" rx="17" fill="#1c2433" stroke="#8e98a8" stroke-width="3"/>
+  <rect x="112" y="181" width="416" height="245" rx="5" fill="url(#screen)"/>
+  <path d="M112 385c111-126 229-142 416-171v65c-156 4-291 63-369 147h-47z" fill="#fff" opacity=".14"/>
+  <path d="M237 426c85-101 171-143 291-147v147z" fill="#0b1836" opacity=".20"/>
+  <circle cx="320" cy="174" r="2.6" fill="#758399"/>
+  <path d="M73 437h494l30 18c3 2 1 6-3 8H46c-4-2-6-6-3-8z" fill="url(#metal)"/>
+  <path d="M278 438h84l-6 5h-72z" fill="#647084"/>
+</svg>

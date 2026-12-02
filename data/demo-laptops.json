@@ -1,0 +1,314 @@
+{
+  "brands": [
+    {
+      "id": "apple",
+      "name": "Apple"
+    },
+    {
+      "id": "dell",
+      "name": "Dell"
+    },
+    {
+      "id": "hp",
+      "name": "HP"
+    },
+    {
+      "id": "lenovo",
+      "name": "Lenovo"
+    },
+    {
+      "id": "asus",
+      "name": "ASUS"
+    },
+    {
+      "id": "acer",
+      "name": "Acer"
+    },
+    {
+      "id": "msi",
+      "name": "MSI"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft"
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung"
+    }
+  ],
+  "products": [
+    {
+      "id": "3cb9e25a-c824-5240-91d3-85f12dd7013d",
+      "brandId": "apple",
+      "name": "Apple MacBook Air 13 M2 · Demo",
+      "price": 920000,
+      "specs": "Sample listing\n8 GB RAM · 256 GB SSD",
+      "imageUrl": "/laptop-products/apple-macbook-air-13-m2.webp"
+    },
+    {
+      "id": "d0cd6d1a-3b6c-5d0b-8d6b-b7c9ecd53d9e",
+      "brandId": "apple",
+      "name": "Apple MacBook Air 13 M3 · Demo",
+      "price": 1180000,
+      "specs": "Sample listing\n16 GB RAM · 256 GB SSD",
+      "imageUrl": "/laptop-products/apple-macbook-air-13-m3.webp"
+    },
+    {
+      "id": "57f5463a-5b7d-5c98-a86a-5725ed7c84f9",
+      "brandId": "apple",
+      "name": "Apple MacBook Air 15 M3 · Demo",
+      "price": 1480000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/apple-macbook-air-15-m3.webp"
+    },
+    {
+      "id": "2e2cee29-2ce7-57a2-8d99-7d7a7ef80bd6",
+      "brandId": "apple",
+      "name": "Apple MacBook Pro 14 M3 Pro · Demo",
+      "price": 2150000,
+      "specs": "Sample listing\n18 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/apple-macbook-pro-14-m3-pro.webp"
+    },
+    {
+      "id": "3a587d09-be57-5354-a89f-57701711fb8d",
+      "brandId": "dell",
+      "name": "Dell Latitude 5420 · Demo",
+      "price": 460000,
+      "specs": "Sample listing\n16 GB RAM · 256 GB SSD",
+      "imageUrl": "/laptop-products/dell-latitude-5420.webp"
+    },
+    {
+      "id": "d9207060-df1e-5736-9042-6dce21802927",
+      "brandId": "dell",
+      "name": "Dell Latitude 5440 · Demo",
+      "price": 690000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/dell-latitude-5440.webp"
+    },
+    {
+      "id": "43bbaeb1-d2a9-540a-8794-7f7a1897c201",
+      "brandId": "dell",
+      "name": "Dell Inspiron 15 3530 · Demo",
+      "price": 580000,
+      "specs": "Sample listing\n8 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/dell-inspiron-15-3530.webp"
+    },
+    {
+      "id": "1bbb3f0b-0704-5822-9457-fcae44d55c54",
+      "brandId": "dell",
+      "name": "Dell XPS 13 9340 · Demo",
+      "price": 1450000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/dell-xps-13-9340.webp"
+    },
+    {
+      "id": "0a35ad49-4d57-5d60-baca-3f5735446072",
+      "brandId": "hp",
+      "name": "HP EliteBook 840 G8 · Demo",
+      "price": 475000,
+      "specs": "Sample listing\n16 GB RAM · 256 GB SSD",
+      "imageUrl": "/laptop-products/hp-elitebook-840-g8.webp"
+    },
+    {
+      "id": "5ac863ac-78f9-5c0a-9e0b-8c28f631125f",
+      "brandId": "hp",
+      "name": "HP ProBook 440 G10 · Demo",
+      "price": 635000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/hp-probook-440-g10.webp"
+    },
+    {
+      "id": "2850f321-c1ad-54bb-b428-a6e557c57200",
+      "brandId": "hp",
+      "name": "HP Pavilion 15 · Demo",
+      "price": 680000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/hp-pavilion-15.webp"
+    },
+    {
+      "id": "a9510a75-bf5f-5bfb-9b19-26d0b283d991",
+      "brandId": "hp",
+      "name": "HP Spectre x360 14 · Demo",
+      "price": 1420000,
+      "specs": "Sample listing\n16 GB RAM · 1024 GB SSD",
+      "imageUrl": "/laptop-products/hp-spectre-x360-14.webp"
+    },
+    {
+      "id": "07ad7b54-170f-5ec7-b76b-85ba76225bad",
+      "brandId": "lenovo",
+      "name": "Lenovo ThinkPad T14 Gen 2 · Demo",
+      "price": 455000,
+      "specs": "Sample listing\n16 GB RAM · 256 GB SSD",
+      "imageUrl": "/laptop-products/lenovo-thinkpad-t14-gen-2.webp"
+    },
+    {
+      "id": "219a738b-f4e8-5575-a232-481d5dc53a91",
+      "brandId": "lenovo",
+      "name": "Lenovo ThinkPad X1 Carbon Gen 10 · Demo",
+      "price": 865000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/lenovo-thinkpad-x1-carbon-gen-10.webp"
+    },
+    {
+      "id": "f88ff6bf-f359-5a3d-995c-443911ca1b41",
+      "brandId": "lenovo",
+      "name": "Lenovo IdeaPad Slim 3 15 · Demo",
+      "price": 525000,
+      "specs": "Sample listing\n8 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/lenovo-ideapad-slim-3-15.webp"
+    },
+    {
+      "id": "e3187af5-bb6c-54ce-a418-5f3519c41691",
+      "brandId": "lenovo",
+      "name": "Lenovo Legion 5 16 · Demo",
+      "price": 1350000,
+      "specs": "Sample listing\n16 GB RAM · 1024 GB SSD",
+      "imageUrl": "/laptop-products/lenovo-legion-5-16.webp"
+    },
+    {
+      "id": "e7a0bbc2-dd14-5d3e-b780-248e8b1e9bc7",
+      "brandId": "asus",
+      "name": "ASUS Vivobook 15 · Demo",
+      "price": 495000,
+      "specs": "Sample listing\n8 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/asus-vivobook-15.webp"
+    },
+    {
+      "id": "b8caad83-7d49-52a8-9f43-766c5530f0c2",
+      "brandId": "asus",
+      "name": "ASUS Zenbook 14 OLED · Demo",
+      "price": 1020000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/asus-zenbook-14-oled.webp"
+    },
+    {
+      "id": "9d8d5ada-7f19-5b8f-8489-94cc46c0163c",
+      "brandId": "asus",
+      "name": "ASUS TUF Gaming A15 · Demo",
+      "price": 985000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/asus-tuf-gaming-a15.webp"
+    },
+    {
+      "id": "2c8f6d81-96a0-5708-9b5d-31171af75e9d",
+      "brandId": "asus",
+      "name": "ASUS ROG Zephyrus G14 · Demo",
+      "price": 1550000,
+      "specs": "Sample listing\n16 GB RAM · 1024 GB SSD",
+      "imageUrl": "/laptop-products/asus-rog-zephyrus-g14.webp"
+    },
+    {
+      "id": "5e59f4d2-ff91-576e-b67b-d02f02cc4d5a",
+      "brandId": "acer",
+      "name": "Acer Aspire 5 15 · Demo",
+      "price": 470000,
+      "specs": "Sample listing\n8 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/acer-aspire-5-15.webp"
+    },
+    {
+      "id": "605c00e1-a0f7-506d-aac8-67ebfcc2f45f",
+      "brandId": "acer",
+      "name": "Acer Swift Go 14 · Demo",
+      "price": 795000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/acer-swift-go-14.webp"
+    },
+    {
+      "id": "ac41f586-1b0f-548a-8f3b-afe53b4e0a8a",
+      "brandId": "acer",
+      "name": "Acer Nitro V 15 · Demo",
+      "price": 980000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/acer-nitro-v-15.webp"
+    },
+    {
+      "id": "826a1ef5-14c4-52f2-a8bd-c6958f5d9218",
+      "brandId": "acer",
+      "name": "Acer Predator Helios Neo 16 · Demo",
+      "price": 1430000,
+      "specs": "Sample listing\n16 GB RAM · 1024 GB SSD",
+      "imageUrl": "/laptop-products/acer-predator-helios-neo-16.webp"
+    },
+    {
+      "id": "c0ed839b-f53e-584f-aae7-dd9b1b28e4dc",
+      "brandId": "msi",
+      "name": "MSI Modern 14 C12M · Demo",
+      "price": 490000,
+      "specs": "Sample listing\n8 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/msi-modern-14-c12m.webp"
+    },
+    {
+      "id": "bbe7d559-2e08-5360-93ef-0947a40f85c6",
+      "brandId": "msi",
+      "name": "MSI Prestige 14 AI Evo · Demo",
+      "price": 1040000,
+      "specs": "Sample listing\n16 GB RAM · 1024 GB SSD",
+      "imageUrl": "/laptop-products/msi-prestige-14-ai-evo.webp"
+    },
+    {
+      "id": "e775f7f7-18fa-5fe1-a612-814390e2a2e4",
+      "brandId": "msi",
+      "name": "MSI Thin 15 · Demo",
+      "price": 935000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/msi-thin-15.webp"
+    },
+    {
+      "id": "d22a48b9-57ca-5914-88c0-5948956a1226",
+      "brandId": "msi",
+      "name": "MSI Katana 15 · Demo",
+      "price": 1260000,
+      "specs": "Sample listing\n16 GB RAM · 1024 GB SSD",
+      "imageUrl": "/laptop-products/msi-katana-15.webp"
+    },
+    {
+      "id": "b1302a98-9007-50c6-b294-9b92c27a0569",
+      "brandId": "microsoft",
+      "name": "Microsoft Surface Laptop 4 13.5 · Demo",
+      "price": 545000,
+      "specs": "Sample listing\n8 GB RAM · 256 GB SSD",
+      "imageUrl": "/laptop-products/microsoft-surface-laptop-4-13-5.webp"
+    },
+    {
+      "id": "02c5698b-26f3-5aed-b50c-6001b4323f5a",
+      "brandId": "microsoft",
+      "name": "Microsoft Surface Laptop 5 13.5 · Demo",
+      "price": 780000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/microsoft-surface-laptop-5-13-5.webp"
+    },
+    {
+      "id": "2ffee124-bb1f-539d-ae47-9202301070a0",
+      "brandId": "microsoft",
+      "name": "Microsoft Surface Laptop 6 15 · Demo",
+      "price": 1120000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/microsoft-surface-laptop-6-15.webp"
+    },
+    {
+      "id": "3b231ac2-c8b3-57d3-bafb-efeb73c69773",
+      "brandId": "microsoft",
+      "name": "Microsoft Surface Laptop 7 13.8 · Demo",
+      "price": 1350000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/microsoft-surface-laptop-7-13-8.webp"
+    },
+    {
+      "id": "2346cb05-6a9f-5b56-baac-7d3511b53a81",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy Book3 15 · Demo",
+      "price": 690000,
+      "specs": "Sample listing\n8 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/samsung-galaxy-book3-15.webp"
+    },
+    {
+      "id": "87e52a99-d487-5487-b34d-b5bf0d753db8",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy Book4 Pro 14 · Demo",
+      "price": 1350000,
+      "specs": "Sample listing\n16 GB RAM · 512 GB SSD",
+      "imageUrl": "/laptop-products/samsung-galaxy-book4-pro-14.webp"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "model": "Apple MacBook Air 13 M2",
+    "file": "/laptop-products/apple-macbook-air-13-m2.webp",
+    "sourcePage": "https://mediamarkt.pl/pl/product/_laptop-apple-macbook-air-13-m28gb256gb-ssdintmacos-polnoc-mly33zea-1466611.html",
+    "sourceImage": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_105142723"
+  },
+  {
+    "model": "Apple MacBook Air 13 M3",
+    "file": "/laptop-products/apple-macbook-air-13-m3.webp",
+    "sourcePage": "https://www.bestbuy.com/site/reviews/apple-macbook-air-13-inch-laptop-m3-chip-built-for-apple-intelligence-16gb-memory-512gb-ssd-midnight/11821398",
+    "sourceImage": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6565/6565842_sd.jpg"
+  },
+  {
+    "model": "Apple MacBook Air 15 M3",
+    "file": "/laptop-products/apple-macbook-air-15-m3.webp",
+    "sourcePage": "https://www.elcorteingles.es/electronica/A51029653-apple-macbook-air-15-2024-m3-16gb-512gb-ssd-153-macos/",
+    "sourceImage": "https://cdn.grupoelcorteingles.es/SGFM/dctm/MEDIA03/202403/05/00115215422716____9__1200x1200.jpg"
+  },
+  {
+    "model": "Apple MacBook Pro 14 M3 Pro",
+    "file": "/laptop-products/apple-macbook-pro-14-m3-pro.webp",
+    "sourcePage": "https://www.ldlc.com/en/product/PB00590430.html",
+    "sourceImage": "https://media.ldlc.com/r1600/ld/products/00/06/07/94/LD0006079424_0006103122.jpg"
+  },
+  {
+    "model": "Dell Latitude 5420",
+    "file": "/laptop-products/dell-latitude-5420.webp",
+    "sourcePage": "https://www.laptopsdirect.co.uk/dell-latitude-5420-core-i5-1145g7-16gb-265gb-ssd-14-inch-windows-10-pro-lap-8ygwk/version.asp",
+    "sourceImage": "https://www.laptopsdirect.co.uk/Images/8YGWK_1_Supersize.jpg?v=3"
+  },
+  {
+    "model": "Dell Latitude 5440",
+    "file": "/laptop-products/dell-latitude-5440.webp",
+    "sourcePage": "https://www.lapodo.co.uk/products/dell-latitude-5440-laptop-i5-1335u-14-fhd-16gb-256gb-ir-cam-mic-3-year-prosupport-plus-mfr",
+    "sourceImage": "https://www.lapodo.co.uk/cdn/shop/files/latitude-5440-1_119ad6db-3f99-48d5-88b5-2408e5ace41c.jpg?v=1743075638"
+  },
+  {
+    "model": "Dell Inspiron 15 3530",
+    "file": "/laptop-products/dell-inspiron-15-3530.webp",
+    "sourcePage": "https://ddtech.mx/producto/?id=17887",
+    "sourceImage": "https://ddtech.mx/assets/uploads/d07d659478d7a2bab84dc5cd54e07a6c.png"
+  },
+  {
+    "model": "Dell XPS 13 9340",
+    "file": "/laptop-products/dell-xps-13-9340.webp",
+    "sourcePage": "https://www.ifixit.com/Device/Dell_XPS_13_9340",
+    "sourceImage": "https://guide-images.cdn.ifixit.com/igi/JUOBEDHMc3XRnGAI.medium"
+  },
+  {
+    "model": "HP EliteBook 840 G8",
+    "file": "/laptop-products/hp-elitebook-840-g8.webp",
+    "sourcePage": "https://www.hp.com/mx-es/shop/laptop-hp-elitebook-840-g8-hp-64n86ls.html",
+    "sourceImage": "https://mx-media.hptiendaenlinea.com/catalog/product/cache/b3b166914d87ce343d4dc5ec5117b502/c/o/corvette_14_naturalsilver_wlan_als-sku_nt_hpcam_fpr_nonodd_win11_coreset_front.jpg"
+  },
+  {
+    "model": "HP ProBook 440 G10",
+    "file": "/laptop-products/hp-probook-440-g10.webp",
+    "sourcePage": "https://www.hpshop.co.za/products/hp-probook-440-g10-14-inch-fhd-laptop-intel-core-i5-1334u-512gb-ssd-8gb-ram-win-11-pro-320924?srsltid=AfmBOoo37U3ysr25Y3IZYw-Z0NJInbxr_o8elCpdRgFs4IAL1N6NNC_a",
+    "sourceImage": "https://www.hpshop.co.za/cdn/shop/files/713a10d7-a557-4099-b5b1-710f005eb8c1-1.jpg?v=1741355669&width=1214"
+  },
+  {
+    "model": "HP Pavilion 15",
+    "file": "/laptop-products/hp-pavilion-15.webp",
+    "sourcePage": "https://www.ifixit.com/Device/HP_Pavilion_15-eg0025nr",
+    "sourceImage": "https://guide-images.cdn.ifixit.com/igi/N6kt2JMuLWGgpIg4.medium"
+  },
+  {
+    "model": "HP Spectre x360 14",
+    "file": "/laptop-products/hp-spectre-x360-14.webp",
+    "sourcePage": "https://www.paklap.pk/hp-spectre-x360-14t-intel-core-ultra-7-2025-price-pakistan.html?srsltid=AfmBOooNVGOfIx1kupFwKDsH-R2if3wrFkrfZJkfY8uztolyLbbOF31O",
+    "sourceImage": "https://www.paklap.pk/media/catalog/product/cache/2cc443e44e97595ea39006016c876eaa/h/p/hp_spectre_14t_price_in_pakistan.png"
+  },
+  {
+    "model": "Lenovo ThinkPad T14 Gen 2",
+    "file": "/laptop-products/lenovo-thinkpad-t14-gen-2.webp",
+    "sourcePage": "https://www.lenovo.com/in/en/p/laptops/thinkpad/thinkpadt/22tpt14t4a1/22tpt14t4a1",
+    "sourceImage": "https://p2-ofp.static.pub/fes/cms/2022/12/12/z7z2jlj2mxb707ea6lccqme4xav431543007.png"
+  },
+  {
+    "model": "Lenovo ThinkPad X1 Carbon Gen 10",
+    "file": "/laptop-products/lenovo-thinkpad-x1-carbon-gen-10.webp",
+    "sourcePage": "https://news.lenovo.com/pressroom/press-releases/windows-11-2022-update-making-the-everyday-easier/thinkpad-x1-carbon-gen-10/",
+    "sourceImage": "https://media.lenovonews.fiestic.com/2022/09/08020321/ThinkPad-X1-Carbon-Gen-10-e1663692177304-600x414.png"
+  },
+  {
+    "model": "Lenovo IdeaPad Slim 3 15",
+    "file": "/laptop-products/lenovo-ideapad-slim-3-15.webp",
+    "sourcePage": "https://hilsoncomputersgh.com/product/lenovo-ideapad-slim-3-15ian8-15-6-inches-intel-core-i3-n305-8gb-ram-256gb-ssd-windows-11-artic-grey/?srsltid=AfmBOopvj69nP_kJ_eulhgEz8l8_q5kA9fyNhpmwNIHi8kfa6zXxKyvY",
+    "sourceImage": "https://i0.wp.com/hilsoncomputersgh.com/wp-content/uploads/2025/02/lenovo-new-core-i3333.png?fit=1080%2C1080&ssl=1"
+  },
+  {
+    "model": "Lenovo Legion 5 16",
+    "file": "/laptop-products/lenovo-legion-5-16.webp",
+    "sourcePage": "https://www.notebookcheck-tr.com/Lenovo-Legion-5-16IRX9.824376.0.html",
+    "sourceImage": "https://www.notebookcheck-tr.com/uploads/tx_nbc2/Lenovo_Legion_5_16IRX9__1_.jpg"
+  },
+  {
+    "model": "ASUS Vivobook 15",
+    "file": "/laptop-products/asus-vivobook-15.webp",
+    "sourcePage": "https://www.jumbo.ae/asus-vivobook-15-intel-core-7-150u-16gb-ram-512gb-ssd-15-6-inch-fhd-windows-11-home-laptop-quiet-blue-x1504vap-bq715wl.html",
+    "sourceImage": "https://mcprod.jumbo.ae/media/catalog/product/x/1/x1504vap-bq715wl_01.jpg"
+  },
+  {
+    "model": "ASUS Zenbook 14 OLED",
+    "file": "/laptop-products/asus-zenbook-14-oled.webp",
+    "sourcePage": "https://www.computronicuae.com/products/asus-asus-zenbook-14-oled-ux3405ca-su855w-intel-core-ultra-9-285h-32gb-ram-1tb-ssd-14-0-oled-3k-touch-screen-120hz-intel-arc-graphics-windows-11-home-eng-arab-keyboard-blue-sleeve",
+    "sourceImage": "https://www.computronicuae.com/cdn/shop/files/UX3405CA-SU855W01_2048x2048.jpg?v=1780504491"
+  },
+  {
+    "model": "ASUS TUF Gaming A15",
+    "file": "/laptop-products/asus-tuf-gaming-a15.webp",
+    "sourcePage": "https://electronyat.qa/en/asus-tuf-gaming-a15-15-6-inch-fhd-1920x1080-144hz-display-amd-ryzen-7-8845h-nvidia-rtx3050-4gb-8gb-ram-512gb-ssd-windows-11-black-fa506ncg-hn347w-masitnfa50922",
+    "sourceImage": "https://backend.electronyat.qa/media/catalog/product/u/n/untitled_design_13__1.png"
+  },
+  {
+    "model": "ASUS ROG Zephyrus G14",
+    "file": "/laptop-products/asus-rog-zephyrus-g14.webp",
+    "sourcePage": "https://www.refurbed.it/p/asus-rog-zephyrus-g14-ga402rk/",
+    "sourceImage": "https://files.refurbed.com/pi/asus-rog-zephyrus-g14-ga402rk-1690356545.jpg"
+  },
+  {
+    "model": "Acer Aspire 5 15",
+    "file": "/laptop-products/acer-aspire-5-15.webp",
+    "sourcePage": "https://www.thegoodguys.com.au/acer-aspire-5-15-inches-i5-13th-gen-8gb-512gb-laptop-nxkhjsa002",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0641/9388/8321/files/50085558_857419.png?v=1774480155"
+  },
+  {
+    "model": "Acer Swift Go 14",
+    "file": "/laptop-products/acer-swift-go-14.webp",
+    "sourcePage": "https://www.bol.com/nl/nl/p/acer-swift-go-14-sfg14-71-57lg-i5-1335u-16-512gb-14-2-8k-oled-90hz/9300000164830541/",
+    "sourceImage": "https://media.s-bol.com/ByL9YKmlkYgx/m1AgWO/550x407.jpg"
+  },
+  {
+    "model": "Acer Nitro V 15",
+    "file": "/laptop-products/acer-nitro-v-15.webp",
+    "sourcePage": "https://www.fnac.com/PC-Portable-Gaming-Acer-Nitro-V-ANV15-51-754J-15-6-Full-HD-144Hz-Intel-Core-i7-16-Go-RAM-512-Go-SSD-Nvidia-GeForce-RTX-4050-TGP-95W-Noir/a18436031/w-4",
+    "sourceImage": "https://static.fnac-static.com/multimedia/Images/FR/MDM/f1/0c/52/22154481/3756-1/tsp20260408112100/PC-Portable-Gaming-Acer-Nitro-V-ANV15-51-754J-15-6-Full-HD-144Hz-Intel-Core-i7-16-Go-RAM-512-Go-D-Nvidia-GeForce-RTX-4050-TGP-95W-Noir.jpg"
+  },
+  {
+    "model": "Acer Predator Helios Neo 16",
+    "file": "/laptop-products/acer-predator-helios-neo-16.webp",
+    "sourcePage": "https://duonglong.vn/laptop-gaming-acer-predator-helios-neo-16-phn16-71-53m7",
+    "sourceImage": "https://bizweb.dktcdn.net/thumb/grande/100/410/941/products/6-6406b5b2-5a44-431b-ab30-ef810ba544c7.png?v=1754387113187"
+  },
+  {
+    "model": "MSI Modern 14 C12M",
+    "file": "/laptop-products/msi-modern-14-c12m.webp",
+    "sourcePage": "https://shopee.co.id/MSI-Modern-14-C12M-9S7-14J112-473-M14-14-FHD-Intel-Core-i3-1215U-512GB-8GB-UHD-Graphic-WIN11-BLK--i.149139811.15199054033",
+    "sourceImage": "https://down-id.img.susercontent.com/file/id-11134207-7qul1-lijo4quim92z27"
+  },
+  {
+    "model": "MSI Prestige 14 AI Evo",
+    "file": "/laptop-products/msi-prestige-14-ai-evo.webp",
+    "sourcePage": "https://es.msi.com/Business-Productivity/Prestige-14-AI-Evo-C1MX",
+    "sourceImage": "https://asset.msi.com/resize/image/global/product/product_1709192418105b79b61ca6c3beb97e15850e4b4d68.png62405b38c58fe0f07fcef2367d8a9ba1/600.png"
+  },
+  {
+    "model": "MSI Thin 15",
+    "file": "/laptop-products/msi-thin-15.webp",
+    "sourcePage": "https://www.scan.co.uk/products/156-msi-thin-15-b13ve-2021uk-fhd-144hz-i7-13620h-16gb-ddr4-512gb-nvme-ssd-6gb-geforce-rtx-4050-win11",
+    "sourceImage": "https://www.scan.co.uk/images/products/xlarge/3698735-xl-a.jpg"
+  },
+  {
+    "model": "MSI Katana 15",
+    "file": "/laptop-products/msi-katana-15.webp",
+    "sourcePage": "https://www.ebay.com/itm/136416109117",
+    "sourceImage": "https://i.ebayimg.com/images/g/mNsAAeSwZAdo-~Nr/s-l960.jpg"
+  },
+  {
+    "model": "Microsoft Surface Laptop 4 13.5",
+    "file": "/laptop-products/microsoft-surface-laptop-4-13-5.webp",
+    "sourcePage": "https://www.comparez-malin.fr/informatique/pc-portable/microsoft-surface-laptop-4-13-5-intel-core-i5-16-go-512-go-noir.html",
+    "sourceImage": "https://cdn.comparez-malin.fr/img/microsoft/2021/25081/microsoft-surface-laptop-4-13-noir-1.jpg"
+  },
+  {
+    "model": "Microsoft Surface Laptop 5 13.5",
+    "file": "/laptop-products/microsoft-surface-laptop-5-13-5.webp",
+    "sourcePage": "https://www.harveynorman.com.au/microsoft-surface-laptop-5-13-5-inch-i5-1235u-16gb-512gb-ssd-laptop-graphite.html",
+    "sourceImage": "https://hnau.imgix.net/media/catalog/product/s/u/surface-laptop-5-graphite-5_1_4.jpg"
+  },
+  {
+    "model": "Microsoft Surface Laptop 6 15",
+    "file": "/laptop-products/microsoft-surface-laptop-6-15.webp",
+    "sourcePage": "https://www.mwave.com.au/product/microsoft-surface-laptop-6-for-business-15-core-ultra-7-16gb-256gb-w11p-plt-ac73733",
+    "sourceImage": "https://cdn.mwave.com.au/images/400/microsoft_surface_laptop_6_for_business_15_i7_16gb_256gb_win11_pro_platinum_ac73733_93820.jpg"
+  },
+  {
+    "model": "Microsoft Surface Laptop 7 13.8",
+    "file": "/laptop-products/microsoft-surface-laptop-7-13-8.webp",
+    "sourcePage": "https://www.thebetterbuy.co.uk/products/Microsoft-Surface-Laptop-7-Copilot-PC-Intel-Core-Ultra-5-35-cm-138and-196388452637",
+    "sourceImage": "https://cdn.thebetterbuy.co.uk/product-images/196388452637/microsoft-surface-laptop-7-copilot-pc-intel-core-ultra-5-35-cm-138and_lg.jpeg"
+  },
+  {
+    "model": "Samsung Galaxy Book3 15",
+    "file": "/laptop-products/samsung-galaxy-book3-15.webp",
+    "sourcePage": "https://geizhals.de/samsung-galaxy-book3-15-graphite-np750xfh-xa1de-a2894994.html?hloc=at&hloc=de",
+    "sourceImage": "https://gzhls.at/i/49/94/2894994-n3.jpg"
+  },
+  {
+    "model": "Samsung Galaxy Book4 Pro 14",
+    "file": "/laptop-products/samsung-galaxy-book4-pro-14.webp",
+    "sourcePage": "https://www.pccomponentes.com/samsung-galaxy-book4-pro-14-np940xgk-kg1es-intel-evo-core-ultra-5-125h-16gb-512gb-ssd-14-tactil",
+    "sourceImage": "https://img.pccomponentes.com/articles/1081/10815456/1942-samsung-galaxy-book4-pro-14-np940xgk-kg1es-intel-evo-core-ultra-5-125h-16gb-512gb-ssd-14-tactil.jpg"
+  }
+]

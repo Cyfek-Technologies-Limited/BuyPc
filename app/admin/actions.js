@@ -4,6 +4,7 @@ import { randomUUID } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { updateCatalog } from "../catalog-store";
+import { parsePhoto, removePhoto, savePhoto } from "../laptop-photos";
 import { checkPassword, clearAdminSession, isAdmin, setAdminSession } from "./session";
 
 const input = (form, key) => String(form.get(key) ?? "").trim();
@@ -45,21 +46,46 @@ export async function addProduct(_, form) {
   if (name.length < 2 || name.length > 100 || specs.length > 500 ||
       !/^\d{1,9}(?:\.\d{1,2})?$/.test(rawPrice) || price <= 0) return { error: "Enter a laptop model, a valid price, and up to 500 characters of specifications." };
 
-  const imageUrl = input(form, "imageUrl");
-  if (imageUrl) {
-    try {
-      const url = new URL(imageUrl);
-      if (url.protocol !== "https:" || url.username || url.password || imageUrl.length > 2048) throw new Error();
-    } catch { return { error: "Use a valid HTTPS image URL or leave it blank." }; }
-  }
+  const photo = await parsePhoto(form.get("photo"));
+  if (photo?.error) return { error: photo.error };
 
   let validBrand = false;
-  await updateCatalog(catalog => {
-    validBrand = catalog.brands.some(brand => brand.id === brandId);
-    if (validBrand) catalog.products.push({ id: randomUUID(), brandId, name, specs, price, imageUrl });
-  });
+  let savedPhoto = false;
+  try {
+    await updateCatalog(async catalog => {
+      validBrand = catalog.brands.some(brand => brand.id === brandId);
+      if (!validBrand) return;
+      if (photo) {
+        await savePhoto(photo);
+        savedPhoto = true;
+      }
+      catalog.products.push({
+        id: randomUUID(), brandId, name, specs, price,
+        imageUrl: photo ? `/laptop-media/${photo.name}` : "",
+      });
+    });
+  } catch (error) {
+    if (savedPhoto) await removePhoto(photo).catch(() => {});
+    throw error;
+  }
   if (!validBrand) return { error: "Choose a brand from the list." };
   revalidatePath("/");
   revalidatePath("/admin");
   return { success: `${name} is now listed on BuyPC.` };
+}
+
+export async function deleteProduct(_, form) {
+  if (!(await isAdmin())) return { error: "Sign in again to make changes." };
+  const id = input(form, "productId");
+  let deleted = false;
+  await updateCatalog(catalog => {
+    const index = catalog.products.findIndex(product => product.id === id);
+    if (index === -1) return;
+    catalog.products.splice(index, 1);
+    deleted = true;
+  });
+  if (!deleted) return { error: "This laptop is no longer listed." };
+  revalidatePath("/");
+  revalidatePath("/admin");
+  return { success: "Laptop removed from BuyPC." };
 }

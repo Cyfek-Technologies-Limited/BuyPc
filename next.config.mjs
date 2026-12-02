@@ -1,1 +1,1 @@
-export default { devIndicators: false, agentRules: false };
+export default { devIndicators: false, agentRules: false, experimental: { serverActions: { bodySizeLimit: "6mb" } } };

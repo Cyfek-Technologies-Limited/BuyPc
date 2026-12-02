@@ -1,7 +1,109 @@
-@import "tailwindcss";
-@theme { --color-brand: #1d4ed8; }
-body { @apply bg-slate-50 text-slate-900 antialiased; }
-.field { @apply grid gap-1 text-sm font-semibold; }
-.field :is(input, select, textarea), .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base font-normal; }
-.action { @apply inline-flex items-center justify-center rounded-lg bg-brand px-4 py-2 font-semibold text-white hover:bg-blue-800 disabled:opacity-60; }
-.card { @apply rounded-xl border border-slate-200 bg-white p-5; }
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw);
+
+.em-flex { @apply tw:flex; }
+.em-flex-wrap { @apply tw:flex-wrap; }
+.em-flex-column { @apply tw:flex-col; }
+.em-flex-align-center { @apply tw:items-center; }
+.em-flex-center { @apply tw:justify-center; }
+.em-relative { @apply tw:relative; }
+
+/* The saved newsletter form originally injects these honeypot styles. */
+#wpforms-39471-field_1-container {
+  position: absolute !important;
+  overflow: hidden !important;
+  display: inline !important;
+  height: 1px !important;
+  width: 1px !important;
+  z-index: -1000 !important;
+  padding: 0 !important;
+}
+#wpforms-39471-field_1-container input { visibility: hidden; }
+#wpforms-conversational-form-page #wpforms-39471-field_1-container label { counter-increment: none; }
+
+#site-content > .elementor-6069[hidden],
+#buypc-catalog[hidden] { display: none !important; }
+.buypc-catalog {
+  @apply tw:py-8 tw:md:py-12;
+  scroll-margin-top: 8rem;
+}
+.buypc-catalog > h1 { @apply tw:mt-3 tw:mb-2; }
+.buypc-catalog > a { color: var(--em-color__primary); }
+.buypc-catalog .buypc-catalog-grid {
+  @apply tw:mt-6 tw:grid tw:grid-cols-2 tw:gap-3 tw:md:grid-cols-3 tw:xl:grid-cols-5;
+}
+.buypc-catalog .buypc-catalog-grid > li.product {
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
+
+.buypc-empty-brand { margin-top: 12px; color: #475569; }
+.buypc-catalog .buypc-catalog-grid { margin-top: 10px; }
+.buypc-catalog .product-thumbnail img { aspect-ratio: 1; object-fit: contain; }
+#buypc-admin .card { @apply tw:rounded-xl tw:border tw:border-slate-200 tw:bg-white tw:p-5; }
+#buypc-admin .field { @apply tw:grid tw:gap-1 tw:text-sm tw:font-semibold; }
+#buypc-admin .field :is(input, select, textarea) { @apply tw:w-full tw:rounded-lg tw:border tw:border-slate-300 tw:bg-white tw:px-3 tw:py-2; }
+#buypc-admin .action { @apply tw:inline-flex tw:items-center tw:justify-center tw:rounded-lg tw:bg-blue-700 tw:px-4 tw:py-2 tw:font-semibold tw:text-white; }
+#buypc-admin .tw\:text-brand { color: #1d4ed8; }
+
+#laptop-catalog { scroll-margin-top: 8rem; }
+.ecomus-products-carousel .product-thumbnail img { aspect-ratio: 1; object-fit: contain; }
+
+/* Match the supplied wide artwork so its text fits on narrow screens. */
+#site-content .elementor-6069 .elementor-element.elementor-element-1752b475 .ecomus-slides-elementor .ecomus-slides-elementor__item {
+  height: auto;
+  aspect-ratio: 1994 / 789;
+  background-position: center;
+  background-size: cover;
+}
+
+
+.em-container.buypc-featured-brands::before,
+.em-container.buypc-featured-brands::after { content: none; }
+.buypc-featured-brands {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-block: 28px 40px;
+}
+.buypc-featured-brand {
+  display: grid;
+  place-items: center;
+  min-height: 76px;
+  background: #f4f7ff;
+  color: #172554;
+  font-size: clamp(16px, 3vw, 32px);
+  font-weight: 800;
+}
+.buypc-featured-brand + .buypc-featured-brand { border-inline-start: 2px solid white; }
+.buypc-featured-brand:first-child { border-radius: 12px 0 0 12px; }
+.buypc-featured-brand:last-child { border-radius: 0 12px 12px 0; }
+.buypc-featured-brand:hover { color: #1d4ed8; background: #e7efff; }
+.buypc-collection { margin-bottom: 45px; scroll-margin-top: 9rem; }
+.buypc-collection-heading { display: flex; gap: 12px; align-items: center; justify-content: space-between; border-bottom: 1px solid #dbe2ee; padding-bottom: 13px; margin-bottom: 17px; }
+.buypc-collection-heading h2 { margin: 0; color: #172554; font-size: clamp(20px, 3vw, 31px); }
+.buypc-collection-heading a, .buypc-buying-help a { color: #1d4ed8; font-weight: 700; }
+.buypc-landing-catalog .buypc-product-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; margin: 0; padding: 0; }
+.buypc-landing-catalog .buypc-product-grid > li.product { margin: 0; width: auto; min-width: 0; list-style: none; }
+.buypc-product-grid .product-inner { height: 100%; display: flex; flex-direction: column; padding: 14px; border: 1px solid #dbe2ee; border-radius: 12px; background: #fff; }
+.buypc-product-grid .product-thumbnail { background: #f7f9fd; border-radius: 8px; overflow: hidden; }
+.buypc-product-grid .product-thumbnail img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+.buypc-product-grid .product-summary { flex: 1; align-items: stretch; gap: 8px; padding: 12px 0 0; }
+.buypc-product-grid .buypc-product-brand { color: #1e40af; font-weight: 700; font-size: .8rem; }
+.buypc-product-grid .woocommerce-loop-product__title { font-size: 1rem; margin: 0; }
+.buypc-product-grid .price { color: #172554; font-size: 1.03rem; font-weight: 700; }
+.buypc-product-grid .buypc-product-specs { display: flex; flex-wrap: wrap; gap: 5px; list-style: none; padding: 0; margin: 3px 0 7px; }
+.buypc-product-specs li { background: #edf2fa; border-radius: 5px; padding: 3px 6px; color: #334155; font-size: .73rem; }
+.buypc-product-grid .product-loop-button-atc { display: flex; width: 100%; margin-top: auto; }
+.buypc-buying-help { margin-bottom: 42px; background: #eef4ff; border-radius: 12px; padding: 24px; }
+.buypc-buying-help h2 { color: #172554; margin: 0 0 6px; font-size: 1.2rem; }
+@media (max-width: 990px) {
+  .buypc-landing-catalog .buypc-product-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .buypc-landing-catalog .buypc-product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+  .buypc-product-grid .product-inner { padding: 8px; }
+  .buypc-featured-brands { margin-block: 18px 28px; }
+  .buypc-featured-brand { min-height: 55px; }
+}

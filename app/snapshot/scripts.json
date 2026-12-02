@@ -1,0 +1,358 @@
+[
+  {
+    "id": "jquery-core-js",
+    "src": "/simsng.com/wp-includes/js/jquery/jquery.min_ver%3D3.7.1.js"
+  },
+  {
+    "id": "jquery-migrate-js",
+    "src": "/simsng.com/wp-includes/js/jquery/jquery-migrate.min_ver%3D3.4.1.js"
+  },
+  {
+    "id": "underscore-js",
+    "src": "/simsng.com/wp-includes/js/underscore.min_ver%3D1.13.8.js"
+  },
+  {
+    "id": "wp-util-js-extra",
+    "code": "\nvar _wpUtilSettings = {\"ajax\":{\"url\":\"/wp-admin/admin-ajax.php\"}};\n//# sourceURL=wp-util-js-extra\n"
+  },
+  {
+    "id": "wp-util-js",
+    "src": "/simsng.com/wp-includes/js/wp-util.min_ver%3D7.1.5.js"
+  },
+  {
+    "id": "moxiejs-js",
+    "src": "/simsng.com/wp-includes/js/plupload/moxie.min_ver%3D1.3.5.1.js"
+  },
+  {
+    "id": "plupload-js",
+    "src": "/simsng.com/wp-includes/js/plupload/plupload.min_ver%3D2.1.9.js"
+  },
+  {
+    "id": "pafe-extension-free-js",
+    "src": "/simsng.com/wp-content/plugins/piotnet-addons-for-elementor/assets/js/minify/extension.min_ver%3D2.4.37.js"
+  },
+  {
+    "id": "wc-single-product-js-extra",
+    "code": "\nvar wc_single_product_params = {\"i18n_required_rating_text\":\"Please select a rating\",\"i18n_rating_options\":[\"1 of 5 stars\",\"2 of 5 stars\",\"3 of 5 stars\",\"4 of 5 stars\",\"5 of 5 stars\"],\"i18n_product_gallery_trigger_text\":\"View full-screen image gallery\",\"review_rating_required\":\"yes\",\"flexslider\":{\"rtl\":false,\"animation\":\"slide\",\"smoothHeight\":true,\"directionNav\":false,\"controlNav\":\"thumbnails\",\"slideshow\":false,\"animationSpeed\":500,\"animationLoop\":false,\"allowOneSlide\":false},\"zoom_enabled\":\"\",\"zoom_options\":[],\"photoswipe_enabled\":\"\",\"photoswipe_options\":{\"shareEl\":false,\"closeOnScroll\":false,\"history\":false,\"hideAnimationDuration\":0,\"showAnimationDuration\":0},\"flexslider_enabled\":\"\"};\n//# sourceURL=wc-single-product-js-extra\n"
+  },
+  {
+    "id": "wc-jquery-blockui-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min_ver%3D2.7.0-wc.11.3.1.js"
+  },
+  {
+    "id": "wc-add-to-cart-js-extra",
+    "code": "\nvar wc_add_to_cart_params = {\"ajax_url\":\"/wp-admin/admin-ajax.php\",\"wc_ajax_url\":\"/?wc-ajax=%%endpoint%%\",\"i18n_view_cart\":\"View cart\",\"cart_url\":\"/shop-cart/\",\"is_cart\":\"\",\"cart_redirect_after_add\":\"no\"};\n//# sourceURL=wc-add-to-cart-js-extra\n"
+  },
+  {
+    "id": "wc-js-cookie-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min_ver%3D2.1.4-wc.11.3.1.js"
+  },
+  {
+    "id": "ecomus-size-guide-content-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/size-guide/assets/js/size-guide-tab_ver%3D7.1.5.js"
+  },
+  {
+    "id": "ecomus-buy-now-script-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/buy-now/assets/buy-now_ver%3D7.1.5.js"
+  },
+  {
+    "id": "ecomus-free-shipping-bar-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/free-shipping-bar/assets/free-shipping-bar_ver%3D1.0.0.js"
+  },
+  {
+    "id": "ecomus-customer-reviews-js-extra",
+    "code": "\nvar ecomusCRA = {\"ajax_url\":\"/wp-admin/admin-ajax.php\",\"upload_video\":\"\",\"limit\":\"3\",\"size\":\"5242880\",\"label\":\"Upload images (Max 3 files)\",\"message\":\"Upload up to 3 images\",\"error\":{\"file_type\":\"Error: accepted file types are PNG, JPG, JPEG, GIF\",\"too_many\":\"Error: You tried to upload too many files. The maximum number of files that can be uploaded is 3.\",\"file_size\":\"The file cannot be uploaded because its size exceeds the limit of 5 MB\"}};\n//# sourceURL=ecomus-customer-reviews-js-extra\n"
+  },
+  {
+    "id": "ecomus-customer-reviews-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/customer-reviews/assets/customer-reviews_ver%3D1.0.0.js"
+  },
+  {
+    "id": "swiper-js",
+    "src": "/simsng.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min_ver%3D8.4.5.js"
+  },
+  {
+    "id": "imagesloaded-js",
+    "src": "/simsng.com/wp-includes/js/imagesloaded.min_ver%3D5.0.0.js"
+  },
+  {
+    "id": "ecomus-js-extra",
+    "code": "\nvar ecomusData = {\"direction\":\"false\",\"ajax_url\":\"/?wc-ajax=%%endpoint%%\",\"admin_ajax_url\":\"/wp-admin/admin-ajax.php\",\"nonce\":\"79c5407c50\",\"header_search_products\":\"1\",\"header_search_product_limit\":\"5\",\"header_sticky\":\"1\",\"header_sticky_on\":\"down\",\"header_mobile_sticky\":\"1\",\"header_mobile_menu_open_primary_submenus_on\":\"all\",\"product_description_lines\":\"6\",\"currency_pos\":\"left\",\"currency_symbol\":\"\\u20a6\",\"thousand_sep\":\",\",\"decimal_sep\":\".\",\"price_decimals\":\"0\",\"product_card_quickadd\":\"1\",\"product_quickadd_nonce\":\"4dfea2565b\",\"product_quickview_nonce\":\"b7e1a0be4b\",\"added_to_cart_notice\":{\"added_to_cart_notice_layout\":\"mini\"}};\n//# sourceURL=ecomus-js-extra\n"
+  },
+  {
+    "id": "ecomus-countdown-js",
+    "src": "/simsng.com/wp-content/themes/ecomus/assets/js/plugins/jquery.countdown_ver%3D1.0.js"
+  },
+  {
+    "id": "wc-add-to-cart-variation-js-extra",
+    "code": "\nvar wc_add_to_cart_variation_params = {\"wc_ajax_url\":\"/?wc-ajax=%%endpoint%%\",\"i18n_no_matching_variations_text\":\"Sorry, no products matched your selection. Please choose a different combination.\",\"i18n_make_a_selection_text\":\"Please select some product options before adding this product to your cart.\",\"i18n_unavailable_text\":\"Sorry, this product is unavailable. Please choose a different combination.\",\"i18n_reset_alert_text\":\"Your selection has been reset. Please select some product options before adding this product to your cart.\"};\n//# sourceURL=wc-add-to-cart-variation-js-extra\n"
+  },
+  {
+    "id": "ecomus-add-to-cart-ajax-js-extra",
+    "code": "\nvar ecomusATCA = {\"add_to_cart_ajax\":\"yes\",\"view_cart_text\":\"View cart\",\"view_cart_link\":\"/shop-cart/\"};\n//# sourceURL=ecomus-add-to-cart-ajax-js-extra\n"
+  },
+  {
+    "id": "ecomus-add-to-cart-ajax-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/add-to-cart-ajax/assets/add-to-cart-ajax_ver%3D1.0.0.js"
+  },
+  {
+    "id": "",
+    "src": "/simsng.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+  },
+  {
+    "id": "",
+    "src": "/simsng.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+  },
+  {
+    "id": "ctc_pro_js-js",
+    "src": "/simsng.com/wp-content/plugins/click-to-chat-pro/public/assets/js/pro_ver%3D1.10.js"
+  },
+  {
+    "id": "ht_ctc_app_js-js-extra",
+    "code": "\nvar ht_ctc_chat_var = {\"number\":\"2347082471978\",\"pre_filled\":\"Hi BuyPC! I want to make an enquiry.\",\"dis_m\":\"show\",\"dis_d\":\"show\",\"css\":\"cursor: pointer; z-index: 99999999;\",\"pos_d\":\"position: fixed; bottom: 120px; right: 30px;\",\"pos_m\":\"position: fixed; bottom: 120px; right: 10px;\",\"side_d\":\"right\",\"side_m\":\"right\",\"schedule\":\"no\",\"se\":\"150\",\"ani\":\"ht_ctc_an_heartBeat\",\"page_id\":\"6069\",\"url_target_d\":\"_blank\",\"ga\":\"yes\",\"gtm\":\"1\",\"fb\":\"yes\",\"webhook_format\":\"json\",\"g_init\":\"close\",\"g_an_event_name\":\"click to chat\",\"gtm_event_name\":\"Click to Chat\",\"pixel_event_name\":\"Click to Chat by HoliThemes\",\"tz\":\"1\",\"bh\":\"always\",\"timedelay\":\"\",\"scroll\":\"\",\"g_time_action\":\"20\",\"g_no_reopen\":\"1\"};\nvar ht_ctc_variables = {\"g_an_event_name\":\"click to chat\",\"gtm_event_name\":\"Click to Chat\",\"pixel_event_type\":\"trackCustom\",\"pixel_event_name\":\"Click to Chat by HoliThemes\",\"g_an_params_v4\":[{\"key\":\"number\",\"value\":\"{number}\"},{\"key\":\"title\",\"value\":\"{title}\"},{\"key\":\"url\",\"value\":\"{url}\"}],\"g_an_params\":[\"g_an_param_1\",\"g_an_param_2\",\"g_an_param_3\"],\"g_an_param_1\":{\"key\":\"number\",\"value\":\"{number}\"},\"g_an_param_2\":{\"key\":\"title\",\"value\":\"{title}\"},\"g_an_param_3\":{\"key\":\"url\",\"value\":\"{url}\"},\"pixel_params_v4\":[{\"key\":\"Category\",\"value\":\"Click to Chat for WhatsApp\"},{\"key\":\"ID\",\"value\":\"{number}\"},{\"key\":\"Title\",\"value\":\"{title}\"},{\"key\":\"URL\",\"value\":\"{url}\"}],\"pixel_params\":[\"pixel_param_1\",\"pixel_param_2\",\"pixel_param_3\",\"pixel_param_4\"],\"pixel_param_1\":{\"key\":\"Category\",\"value\":\"Click to Chat for WhatsApp\"},\"pixel_param_2\":{\"key\":\"ID\",\"value\":\"{number}\"},\"pixel_param_3\":{\"key\":\"Title\",\"value\":\"{title}\"},\"pixel_param_4\":{\"key\":\"URL\",\"value\":\"{url}\"},\"gtm_params_v4\":[{\"key\":\"type\",\"value\":\"chat\"},{\"key\":\"number\",\"value\":\"{number}\"},{\"key\":\"title\",\"value\":\"{title}\"},{\"key\":\"url\",\"value\":\"{url}\"},{\"key\":\"ref\",\"value\":\"dataLayer push\"}],\"gtm_params\":[\"gtm_param_1\",\"gtm_param_2\",\"gtm_param_3\",\"gtm_param_4\",\"gtm_param_5\"],\"gtm_param_1\":{\"key\":\"type\",\"value\":\"chat\"},\"gtm_param_2\":{\"key\":\"number\",\"value\":\"{number}\"},\"gtm_param_3\":{\"key\":\"title\",\"value\":\"{title}\"},\"gtm_param_4\":{\"key\":\"url\",\"value\":\"{url}\"},\"gtm_param_5\":{\"key\":\"ref\",\"value\":\"dataLayer push\"}};\n//# sourceURL=ht_ctc_app_js-js-extra\n"
+  },
+  {
+    "id": "driff-js-js",
+    "src": "/simsng.com/wp-content/themes/ecomus/assets/js/plugins/drift.min_ver%3D7.1.5.js"
+  },
+  {
+    "id": "wp-hooks-js",
+    "src": "/simsng.com/wp-includes/js/dist/hooks.min_ver%3Df0f188028580e8dc1255.js"
+  },
+  {
+    "id": "wp-i18n-js",
+    "src": "/simsng.com/wp-includes/js/dist/i18n.min_ver%3D1dfe7db3940c23ea9216.js"
+  },
+  {
+    "id": "wp-i18n-js-after",
+    "code": "\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n"
+  },
+  {
+    "id": "cr-frontend-js-js-extra",
+    "code": "\nvar cr_ajax_object = {\"ajax_url\":\"/wp-admin/admin-ajax.php\"};\nvar cr_ajax_object = {\"ajax_url\":\"/wp-admin/admin-ajax.php\",\"disable_lightbox\":\"0\",\"flags_url\":\"/wp-content/plugins/customer-reviews-woocommerce/img/flags/\"};\n//# sourceURL=cr-frontend-js-js-extra\n"
+  },
+  {
+    "id": "cr-frontend-js-js",
+    "src": "/simsng.com/wp-content/plugins/customer-reviews-woocommerce/js/frontend_ver%3D5.129.0.js"
+  },
+  {
+    "id": "cr-colcade-js",
+    "src": "/simsng.com/wp-content/plugins/customer-reviews-woocommerce/js/colcade_ver%3D5.129.0.js"
+  },
+  {
+    "id": "swv-js",
+    "src": "/simsng.com/wp-content/plugins/contact-form-7/includes/swv/js/index_ver%3D6.2.6.js"
+  },
+  {
+    "id": "contact-form-7-js-before",
+    "code": "\nvar wpcf7 = {\n    \"api\": {\n        \"root\": \"\\/wp-json\\/\",\n        \"namespace\": \"contact-form-7\\/v1\"\n    },\n    \"cached\": 1\n};\n//# sourceURL=contact-form-7-js-before\n"
+  },
+  {
+    "id": "contact-form-7-js",
+    "src": "/simsng.com/wp-content/plugins/contact-form-7/includes/js/index_ver%3D6.2.6.js"
+  },
+  {
+    "id": "eacf7-frontend-js-extra",
+    "code": "\nvar eacf7 = {\"homeUrl\":\"\",\"ajaxUrl\":\"/wp-admin/admin-ajax.php\",\"pluginUrl\":\"/wp-content/plugins/essential-addons-for-contact-form-7\",\"nonce\":\"e97ef48770\",\"isPro\":\"\",\"upgradeUrl\":\"/wp-admin/admin.php?billing_cycle=annual&page=eacf7-pricing\"};\n//# sourceURL=eacf7-frontend-js-extra\n"
+  },
+  {
+    "id": "eacf7-frontend-js",
+    "src": "/simsng.com/wp-content/plugins/essential-addons-for-contact-form-7/assets/js/frontend_ver%3D1.0.8.js"
+  },
+  {
+    "id": "eacf7-int-tel-input-js",
+    "src": "/simsng.com/wp-content/plugins/essential-addons-for-contact-form-7/assets/vendor/int-tel-input/js/intlTelInput.min_ver%3D23.7.4.js"
+  },
+  {
+    "id": "eacf7-datetimepicker-js",
+    "src": "/simsng.com/wp-content/plugins/essential-addons-for-contact-form-7/assets/vendor/datetimepicker/jquery.datetimepicker.full_ver%3D2.5.20.js"
+  },
+  {
+    "id": "eacf7-range-slider-js",
+    "src": "/simsng.com/wp-content/plugins/essential-addons-for-contact-form-7/assets/vendor/rangeslider/rangeslider_ver%3D2.3.2.js"
+  },
+  {
+    "id": "backbone-js",
+    "src": "/simsng.com/wp-includes/js/backbone.min_ver%3D1.6.1.js"
+  },
+  {
+    "id": "wp-backbone-js",
+    "src": "/simsng.com/wp-includes/js/wp-backbone.min_ver%3D7.1.5.js"
+  },
+  {
+    "id": "media-models-js-extra",
+    "code": "\nvar _wpMediaModelsL10n = {\"settings\":{\"ajaxurl\":\"/wp-admin/admin-ajax.php\",\"post\":{\"id\":0}}};\n//# sourceURL=media-models-js-extra\n"
+  },
+  {
+    "id": "media-models-js",
+    "src": "/simsng.com/wp-includes/js/media-models.min_ver%3D7.1.5.js"
+  },
+  {
+    "id": "wp-plupload-js-extra",
+    "code": "\nvar pluploadL10n = {\"queue_limit_exceeded\":\"You have attempted to queue too many files.\",\"file_exceeds_size_limit\":\"%s exceeds the maximum upload size for this site.\",\"zero_byte_file\":\"This file is empty. Please try another.\",\"invalid_filetype\":\"This file cannot be processed by the web server.\",\"not_an_image\":\"This file is not an image. Please try another.\",\"image_memory_exceeded\":\"Memory exceeded. Please try another smaller file.\",\"image_dimensions_exceeded\":\"This is larger than the maximum size. Please try another.\",\"default_error\":\"An error occurred in the upload. Please try again later.\",\"missing_upload_url\":\"There was a configuration error. Please contact the server administrator.\",\"upload_limit_exceeded\":\"You may only upload 1 file.\",\"http_error\":\"Unexpected response from the server. The file may have been uploaded successfully. Check in the Media Library or reload the page.\",\"http_error_image\":\"The server cannot process the image. This can happen if the server is busy or does not have enough resources to complete the task. Uploading a smaller image may help. Suggested maximum size is 2560 pixels.\",\"upload_failed\":\"Upload failed.\",\"big_upload_failed\":\"Please try uploading this file with the %1$sbrowser uploader%2$s.\",\"big_upload_queued\":\"%s exceeds the maximum upload size for the multi-file uploader when used in your browser.\",\"io_error\":\"IO error.\",\"security_error\":\"Security error.\",\"file_cancelled\":\"File canceled.\",\"upload_stopped\":\"Upload stopped.\",\"dismiss\":\"Dismiss\",\"crunching\":\"Crunching\\u2026\",\"deleted\":\"moved to the Trash.\",\"error_uploading\":\"\\u201c%s\\u201d has failed to upload.\",\"unsupported_image\":\"The server cannot process HEIC images. Convert it to JPEG before uploading.\",\"noneditable_image\":\"The web server cannot generate responsive image sizes for this image. Convert it to JPEG or PNG before uploading.\",\"file_url_copied\":\"The file URL has been copied to your clipboard\"};\n//# sourceURL=wp-plupload-js-extra\n"
+  },
+  {
+    "id": "wp-plupload-js",
+    "src": "/simsng.com/wp-includes/js/plupload/wp-plupload.min_ver%3D7.1.5.js"
+  },
+  {
+    "id": "woocommerce-js-extra",
+    "code": "\nvar woocommerce_params = {\"ajax_url\":\"/wp-admin/admin-ajax.php\",\"wc_ajax_url\":\"/?wc-ajax=%%endpoint%%\",\"i18n_password_show\":\"Show password\",\"i18n_password_hide\":\"Hide password\"};\n//# sourceURL=woocommerce-js-extra\n"
+  },
+  {
+    "id": "woocommerce-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min_ver%3D11.3.1.js"
+  },
+  {
+    "id": "eacf7-select2-js",
+    "src": "/simsng.com/wp-content/plugins/essential-addons-for-contact-form-7/assets/vendor/select2/select2.min_ver%3D4.0.13.js"
+  },
+  {
+    "id": "wp-polyfill-js",
+    "src": "/simsng.com/wp-includes/js/dist/vendor/wp-polyfill.min_ver%3D3.15.0.js"
+  },
+  {
+    "id": "wc-select2-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/select2/select2.full.min_ver%3D4.0.3-wc.11.3.1.js"
+  },
+  {
+    "id": "jquery-serialize-object-js",
+    "src": "/simsng.com/wp-includes/js/jquery/jquery.serialize-object_ver%3D0.2-wp.js"
+  },
+  {
+    "id": "ecomus-products-filter-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/products-filter/assets/js/products-filter_ver%3D20220606.js"
+  },
+  {
+    "id": "sourcebuster-js-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min_ver%3D11.3.1.js"
+  },
+  {
+    "id": "wc-order-attribution-js-extra",
+    "code": "\nvar wc_order_attribution = {\"params\":{\"lifetime\":1.0000000000000000818030539140313095458623138256371021270751953125e-5,\"session\":30,\"base64\":false,\"ajaxurl\":\"/wp-admin/admin-ajax.php\",\"prefix\":\"wc_order_attribution_\",\"allowTracking\":true},\"fields\":{\"source_type\":\"current.typ\",\"referrer\":\"current_add.rf\",\"utm_campaign\":\"current.cmp\",\"utm_source\":\"current.src\",\"utm_medium\":\"current.mdm\",\"utm_content\":\"current.cnt\",\"utm_id\":\"current.id\",\"utm_term\":\"current.trm\",\"utm_source_platform\":\"current.plt\",\"utm_creative_format\":\"current.fmt\",\"utm_marketing_tactic\":\"current.tct\",\"session_entry\":\"current_add.ep\",\"session_start_time\":\"current_add.fd\",\"session_pages\":\"session.pgs\",\"session_count\":\"udata.vst\",\"user_agent\":\"udata.uag\"}};\n//# sourceURL=wc-order-attribution-js-extra\n"
+  },
+  {
+    "id": "wc-order-attribution-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min_ver%3D11.3.1.js"
+  },
+  {
+    "id": "ecomus_variation_images-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/variation-images/js/variation-images-frontend_ver%3D20220319.js"
+  },
+  {
+    "id": "ecomus-product-video-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/product-video/assets/product-video_ver%3D20240506.js"
+  },
+  {
+    "id": "mega-menu-script-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/mega-menu/js/scripts_ver%3D1.0.0.js"
+  },
+  {
+    "id": "notify-js",
+    "src": "/simsng.com/wp-content/themes/ecomus/assets/js/plugins/notify.min_ver%3D1.0.0.js"
+  },
+  {
+    "id": "ecomus-popup-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/modules/popup/assets/js/frontend_ver%3D1.0.js"
+  },
+  {
+    "id": "elementor-webpack-runtime-js",
+    "src": "/simsng.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min_ver%3D4.4.2.js"
+  },
+  {
+    "id": "elementor-frontend-modules-js",
+    "src": "/simsng.com/wp-content/plugins/elementor/assets/js/frontend-modules.min_ver%3D4.4.2.js"
+  },
+  {
+    "id": "jquery-ui-core-js-before",
+    "code": "\njQuery.uiBackCompat = true;\n//# sourceURL=jquery-ui-core-js-before\n"
+  },
+  {
+    "id": "jquery-ui-core-js",
+    "src": "/simsng.com/wp-includes/js/jquery/ui/core.min_ver%3D1.14.2.js"
+  },
+  {
+    "id": "elementor-frontend-js-before",
+    "code": "\nvar elementorFrontendConfig = {\"environmentMode\":{\"edit\":false,\"wpPreview\":false,\"isScriptDebug\":false},\"i18n\":{\"shareOnFacebook\":\"Share on Facebook\",\"shareOnX\":\"Share on X\",\"pinIt\":\"Pin it\",\"download\":\"Download\",\"downloadImage\":\"Download image\",\"fullscreen\":\"Fullscreen\",\"zoom\":\"Zoom\",\"share\":\"Share\",\"playVideo\":\"Play Video\",\"previous\":\"Previous\",\"next\":\"Next\",\"close\":\"Close\",\"a11yCarouselPrevSlideMessage\":\"Previous slide\",\"a11yCarouselNextSlideMessage\":\"Next slide\",\"a11yCarouselFirstSlideMessage\":\"This is the first slide\",\"a11yCarouselLastSlideMessage\":\"This is the last slide\",\"a11yCarouselPaginationBulletMessage\":\"Go to slide\"},\"is_rtl\":false,\"breakpoints\":{\"xs\":0,\"sm\":480,\"md\":768,\"lg\":1025,\"xl\":1440,\"xxl\":1600},\"responsive\":{\"breakpoints\":{\"mobile\":{\"label\":\"Mobile Portrait\",\"value\":767,\"default_value\":767,\"direction\":\"max\",\"is_enabled\":true},\"mobile_extra\":{\"label\":\"Mobile Landscape\",\"value\":880,\"default_value\":880,\"direction\":\"max\",\"is_enabled\":false},\"tablet\":{\"label\":\"Tablet Portrait\",\"value\":1024,\"default_value\":1024,\"direction\":\"max\",\"is_enabled\":true},\"tablet_extra\":{\"label\":\"Tablet Landscape\",\"value\":1200,\"default_value\":1200,\"direction\":\"max\",\"is_enabled\":false},\"laptop\":{\"label\":\"Laptop\",\"value\":1366,\"default_value\":1366,\"direction\":\"max\",\"is_enabled\":false},\"widescreen\":{\"label\":\"Widescreen\",\"value\":2400,\"default_value\":2400,\"direction\":\"min\",\"is_enabled\":false}},\"hasCustomBreakpoints\":false},\"version\":\"4.4.2\",\"is_static\":false,\"experimentalFeatures\":{\"e_font_icon_svg\":true,\"additional_custom_breakpoints\":true,\"container\":true,\"e_optimized_markup\":true,\"e_mcp_revision_snapshots\":true,\"nested-elements\":true,\"import-export-customization\":true},\"urls\":{\"assets\":\"\\/wp-content\\/plugins\\/elementor\\/assets\\/\",\"ajaxurl\":\"\\/wp-admin\\/admin-ajax.php\",\"uploadUrl\":\"\\/wp-content\\/uploads\"},\"nonces\":{\"floatingButtonsClickTracking\":\"4a6e20c483\",\"atomicFormsSendForm\":\"6902541a79\"},\"swiperClass\":\"swiper\",\"settings\":{\"page\":[],\"editorPreferences\":[]},\"kit\":{\"active_breakpoints\":[\"viewport_mobile\",\"viewport_tablet\"],\"global_image_lightbox\":\"yes\",\"lightbox_enable_counter\":\"yes\",\"lightbox_enable_fullscreen\":\"yes\",\"lightbox_enable_zoom\":\"yes\",\"lightbox_enable_share\":\"yes\",\"lightbox_title_src\":\"title\",\"lightbox_description_src\":\"description\"},\"post\":{\"id\":6069,\"title\":\"Nigeria%27s%20%231%20Online%20Electronics%20Store%20-%20SIMS%20Online\",\"excerpt\":\"\",\"featuredImage\":false}};\n//# sourceURL=elementor-frontend-js-before\n"
+  },
+  {
+    "id": "elementor-snapshot-compat",
+    "code": "window.__elementorChunks = {\n  \"background-slideshow\": { default: class {} },\n  \"background-video\": { default: class {} },\n  \"text-editor\": { default: class {} },\n  \"image-carousel\": { default: class {\n    constructor({ $element }) {\n      const carousel = $element[0].querySelector(\".elementor-image-carousel-wrapper\");\n      if (!carousel || carousel.swiper || !window.Swiper) return;\n      const settings = $element.data(\"settings\") || {};\n      new window.Swiper(carousel, {\n        speed: Number(settings.speed) || 500,\n        loop: settings.infinite !== \"no\",\n        slidesPerView: Number(settings.slides_to_show_mobile) || 1,\n        slidesPerGroup: Number(settings.slides_to_scroll_mobile) || 1,\n        breakpoints: {\n          768: { slidesPerView: Number(settings.slides_to_show_tablet) || 3, slidesPerGroup: Number(settings.slides_to_scroll_tablet) || 1 },\n          1025: { slidesPerView: Number(settings.slides_to_show) || 3, slidesPerGroup: Number(settings.slides_to_scroll) || 1 },\n        },\n      });\n    }\n  } },\n};"
+  },
+  {
+    "id": "elementor-frontend-js",
+    "src": "/simsng.com/wp-content/plugins/elementor/assets/js/frontend.min_ver%3D4.4.2.js"
+  },
+  {
+    "id": "regenerator-runtime-js",
+    "src": "/simsng.com/wp-includes/js/dist/vendor/regenerator-runtime.min_ver%3D0.14.1.js"
+  },
+  {
+    "id": "ecomus-elementor-widgets-js",
+    "src": "/simsng.com/wp-content/plugins/ecomus-addons/assets/js/elementor-widgets_ver%3D2.0.0.js"
+  },
+  {
+    "id": "wpforms-validation-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/lib/jquery.validate.min_ver%3D1.21.0.js"
+  },
+  {
+    "id": "wpforms-mailcheck-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/lib/mailcheck.min_ver%3D1.1.2.js"
+  },
+  {
+    "id": "wpforms-punycode-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/lib/punycode.min_ver%3D1.0.0.js"
+  },
+  {
+    "id": "wpforms-generic-utils-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/js/share/utils.min_ver%3D1.9.8.7.js"
+  },
+  {
+    "id": "wpforms-settings",
+    "code": "var wpforms_settings = {\"val_required\": \"This field is required.\", \"val_email\": \"Please enter a valid email address.\", \"val_email_suggestion\": \"Did you mean {suggestion}?\", \"val_email_suggestion_title\": \"Click to accept this suggestion.\", \"val_email_restricted\": \"This email address is not allowed.\", \"val_number\": \"Please enter a valid number.\", \"val_number_positive\": \"Please enter a valid positive number.\", \"val_minimum_price\": \"Amount entered is less than the required minimum.\", \"val_confirm\": \"Field values do not match.\", \"val_checklimit\": \"You have exceeded the number of allowed selections: {#}.\", \"val_limit_characters\": \"{count} of {limit} max characters.\", \"val_limit_words\": \"{count} of {limit} max words.\", \"val_min\": \"Please enter a value greater than or equal to {0}.\", \"val_max\": \"Please enter a value less than or equal to {0}.\", \"val_recaptcha_fail_msg\": \"Google reCAPTCHA verification failed, please try again later.\", \"val_turnstile_fail_msg\": \"Cloudflare Turnstile verification failed, please try again later.\", \"val_inputmask_incomplete\": \"Please fill out the field in required format.\", \"uuid_cookie\": \"1\", \"locale\": \"en\", \"country\": \"\", \"country_list_label\": \"Country list\", \"wpforms_plugin_url\": \"/wp-content/plugins/wpforms/\", \"gdpr\": \"\", \"ajaxurl\": \"/wp-admin/admin-ajax.php\", \"mailcheck_enabled\": \"1\", \"mailcheck_domains\": [], \"mailcheck_toplevel_domains\": [\"dev\"], \"is_ssl\": \"1\", \"currency_code\": \"USD\", \"currency_thousands\": \",\", \"currency_decimals\": \"2\", \"currency_decimal\": \".\", \"currency_symbol\": \"$\", \"currency_symbol_pos\": \"left\", \"val_requiredpayment\": \"Payment is required.\", \"val_creditcard\": \"Please enter a valid credit card number.\", \"css_vars\": [\"field-border-radius\", \"field-border-style\", \"field-border-size\", \"field-background-color\", \"field-border-color\", \"field-text-color\", \"field-menu-color\", \"label-color\", \"label-sublabel-color\", \"label-error-color\", \"button-border-radius\", \"button-border-style\", \"button-border-size\", \"button-background-color\", \"button-border-color\", \"button-text-color\", \"page-break-color\", \"background-image\", \"background-position\", \"background-repeat\", \"background-size\", \"background-width\", \"background-height\", \"background-color\", \"background-url\", \"container-padding\", \"container-border-style\", \"container-border-width\", \"container-border-color\", \"container-border-radius\", \"field-size-input-height\", \"field-size-input-spacing\", \"field-size-font-size\", \"field-size-line-height\", \"field-size-padding-h\", \"field-size-checkbox-size\", \"field-size-sublabel-spacing\", \"field-size-icon-size\", \"label-size-font-size\", \"label-size-line-height\", \"label-size-sublabel-font-size\", \"label-size-sublabel-line-height\", \"button-size-font-size\", \"button-size-height\", \"button-size-padding-h\", \"button-size-margin-top\", \"container-shadow-size-box-shadow\"], \"val_post_max_size\": \"The total size of the selected files {totalSize} MB exceeds the allowed limit {maxSize} MB.\", \"val_time12h\": \"Please enter time in 12-hour AM/PM format (eg 8:45 AM).\", \"val_time24h\": \"Please enter time in 24-hour format (eg 22:45).\", \"val_time_limit\": \"Please enter time between {minTime} and {maxTime}.\", \"val_url\": \"Please enter a valid URL.\", \"val_fileextension\": \"File type is not allowed.\", \"val_filesize\": \"File exceeds max size allowed. File was not uploaded.\", \"post_max_size\": \"268435456\", \"isModernMarkupEnabled\": \"1\", \"formErrorMessagePrefix\": \"Form error message\", \"errorMessagePrefix\": \"Error message\", \"submitBtnDisabled\": \"Submit button is disabled during form submission.\", \"readOnlyDisallowedFields\": [\"captcha\", \"repeater\", \"content\", \"divider\", \"hidden\", \"html\", \"entry-preview\", \"pagebreak\", \"layout\", \"payment-total\"], \"error_updating_token\": \"Error updating token. Please try again or contact support if the issue persists.\", \"network_error\": \"Network error or server is unreachable. Check your connection or try again later.\", \"token_cache_lifetime\": \"86400\", \"hn_data\": {\"39471\": 1}, \"address_field\": {\"list_countries_without_states\": [\"GB\", \"DE\", \"CH\", \"NL\"]}, \"val_phone\": \"Please enter a valid phone number.\", \"val_password_strength\": \"A stronger password is required. Consider using upper and lower case letters, numbers, and symbols.\", \"entry_preview_iframe_styles\": [\"/wp-includes/js/tinymce/skins/lightgray/content.min.css?ver=7.1.5\", \"/wp-includes/css/dashicons.min.css?ver=7.1.5\", \"/wp-includes/js/tinymce/skins/wordpress/wp-content.css?ver=7.1.5\", \"/wp-content/plugins/wpforms/assets/pro/css/fields/richtext/editor-content.min.css\"], \"indicatorStepsPattern\": \"Step {current} of {total}\"};"
+  },
+  {
+    "id": "wpforms-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/js/frontend/wpforms.min_ver%3D1.9.8.7.js"
+  },
+  {
+    "id": "wpforms-modern-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/js/frontend/wpforms-modern.min_ver%3D1.9.8.7.js"
+  },
+  {
+    "id": "wpforms-address-field-js",
+    "src": "/simsng.com/wp-content/plugins/wpforms/assets/js/frontend/fields/address.min_ver%3D1.9.8.7.js"
+  },
+  {
+    "id": "wc-single-product-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min_ver%3D11.3.1.js"
+  },
+  {
+    "id": "wc-add-to-cart-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min_ver%3D11.3.1.js"
+  },
+  {
+    "id": "wc-photoswipe-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min_ver%3D4.1.1-wc.11.3.1.js"
+  },
+  {
+    "id": "wc-photoswipe-ui-default-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min_ver%3D4.1.1-wc.11.3.1.js"
+  },
+  {
+    "id": "ecomus-js",
+    "src": "/simsng.com/wp-content/themes/ecomus/assets/js/scripts.min_ver%3D20250228.js"
+  },
+  {
+    "id": "wc-add-to-cart-variation-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.min_ver%3D11.3.1.js"
+  },
+  {
+    "id": "wc-flexslider-js",
+    "src": "/simsng.com/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min_ver%3D2.7.2-wc.11.3.1.js"
+  },
+  {
+    "id": "ht_ctc_app_js-js",
+    "src": "/simsng.com/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/js/bc/app_ver%3D4.47.js"
+  }
+]

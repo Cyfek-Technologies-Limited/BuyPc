@@ -2,3 +2,4 @@ node_modules/
 .next/
 .env*
 /data/laptops.json
+/data/laptop-photos/
