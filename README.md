@@ -1,16 +1,14 @@
-# SIMS storefront frontend
+# BuyPC Laptop Store
 
-This project runs the supplied storefront snapshot in Next.js App Router. The homepage keeps the captured HTML, responsive theme CSS, images, fonts and widget scripts. Tailwind supplies the shared layout classes and the browser-side cart, quick view, and search suggestion layouts. The original storefront segments are in app/snapshot and saved assets are in public/simsng.com.
-
-## Run locally
-
-Open this folder in VS Code. Use Node.js 20.9 or newer, then run:
+Run the store with Node.js 20.9 or newer.
 
 ```powershell
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Use npm run build to verify a production build.
+Open http://localhost:3000 for the store or http://localhost:3000/admin to manage the catalog. Read the generated BUYPC_ADMIN_PASSWORD in .env.local to sign in. If you change it, restart the server. Keep this file private.
 
-The supplied source contains one homepage and its assets. Search suggestions, product quick view, and the cart use the saved product data. Cart items stay in the browser. Account sign-in, newsletter signup, and checkout require their own services.
+In the admin dashboard, add a brand, then list a laptop with its model and price. Specifications and an HTTPS image URL are optional. Published brands and laptops appear in the storefront.
+
+The store runs on a single Node.js instance with a writable catalog directory. The catalog is saved in data/laptops.json by default. Set BUYPC_CATALOG_DIR to use a different persistent folder. Use HTTPS and set BUYPC_SECURE_COOKIES=true when hosting the store publicly. The cart is stored in each shopper's browser and can be shared with BuyPC on WhatsApp.
